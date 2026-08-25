@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SetuID — Portable Trust. Worker Owned.</title>
+<meta name="description" content="SetuID is a consent-led portable reputation passport for India's gig and informal workforce." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 28 28" width="28" height="28">
+          <circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2"/>
+          <circle cx="14" cy="14" r="3.4" fill="currentColor"/>
+        </svg>
+      </span>
+      SetuID
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#problem">The Problem</a>
+      <a href="#audiences">Who it's for</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#passport-demo">Passport Demo</a>
+    </nav>
+    <a class="btn btn-ghost header-cta" href="#audiences">Explore the Demo</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Digital Public Infrastructure for Reputation</p>
+        <h1 class="hero-headline">
+          Your work record shouldn't disappear when you switch apps.
+        </h1>
+        <p class="hero-sub">
+          SetuID gives India's gig and informal workforce a single, portable reputation passport — verified once, trusted everywhere, shared only with consent.
+        </p>
+        <div class="hero-actions">
+          <a href="#audiences" class="btn btn-primary">Explore Worker Demo</a>
+          <a href="#problem" class="btn btn-secondary">See How Verification Works</a>
+        </div>
+        <ul class="trust-strip" aria-label="Verified integrations">
+          <li>Aadhaar‑linked</li>
+          <li>DigiLocker verified</li>
+          <li>e‑Shram registered</li>
+          <li>Consent‑led sharing</li>
+          <li>DPDP Act aligned</li>
+        </ul>
+      </div>
+
+      <div class="hero-diagram reveal" aria-hidden="true">
+        <svg class="thread-svg" viewBox="0 0 480 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- feeder nodes -->
+          <g class="thread-labels">
+            <circle class="node node-feed" cx="70" cy="70" r="7"/>
+            <text class="node-label" x="90" y="75">Aadhaar</text>
+
+            <circle class="node node-feed" cx="70" cy="150" r="7"/>
+            <text class="node-label" x="90" y="155">DigiLocker</text>
+
+            <circle class="node node-feed" cx="70" cy="230" r="7"/>
+            <text class="node-label" x="90" y="235">e‑Shram</text>
+          </g>
+
+          <!-- feeder lines into passport -->
+          <path class="thread-path" d="M77 70 C 160 70, 170 150, 236 150" />
+          <path class="thread-path" d="M77 150 C 190 150, 190 150, 236 150" />
+          <path class="thread-path" d="M77 230 C 160 230, 170 150, 236 150" />
+
+          <!-- passport node -->
+          <circle class="node node-core" cx="250" cy="150" r="16"/>
+          <text class="node-label node-label-core" x="250" y="196" text-anchor="middle">Worker Passport</text>
+
+          <!-- outbound lines -->
+          <path class="thread-path thread-path-out" d="M262 150 C 330 150, 340 240, 400 260" />
+          <path class="thread-path thread-path-out" d="M262 158 C 330 200, 340 300, 400 340" />
+
+          <circle class="node node-out" cx="410" cy="262" r="7"/>
+          <text class="node-label" x="345" y="248">Platform</text>
+
+          <circle class="node node-out" cx="410" cy="342" r="7"/>
+          <text class="node-label" x="335" y="368">Employer</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROBLEM FRAMING ============ -->
+  <section class="problem" id="problem">
+    <div class="container">
+      <p class="eyebrow reveal">The Broken Trust Loop</p>
+      <h2 class="section-title reveal">Reputation that resets every time you move</h2>
+      <p class="section-lede reveal">
+        Every platform builds its own private ledger of a worker's history. Change apps, and that history stays locked inside the one you left — so the workforce keeps re‑proving what it already earned.
+      </p>
+
+      <div class="loop-diagram reveal" role="img" aria-label="A cycle showing a worker earning reputation on a platform, switching platforms, and losing that reputation, repeating.">
+        <div class="loop-step">
+          <span class="loop-num">Earns trust</span>
+          <p>A worker builds ratings and history on Platform A</p>
+        </div>
+        <div class="loop-arrow" aria-hidden="true">→</div>
+        <div class="loop-step">
+          <span class="loop-num">Switches work</span>
+          <p>They move to Platform B for better hours or pay</p>
+        </div>
+        <div class="loop-arrow" aria-hidden="true">→</div>
+        <div class="loop-step loop-step-loss">
+          <span class="loop-num">Starts at zero</span>
+          <p>History stays locked in Platform A — nothing carries over</p>
+        </div>
+        <div class="loop-arrow loop-arrow-return" aria-hidden="true">↻</div>
+      </div>
+
+      <div class="pain-grid">
+        <article class="pain-card reveal">
+          <h3>Worker pain</h3>
+          <p>Years of on‑time deliveries and good ratings vanish the moment they leave an app — so switching platforms always means starting over.</p>
+        </article>
+        <article class="pain-card reveal">
+          <h3>Platform pain</h3>
+          <p>Every new sign‑up is a stranger. Platforms repeat the same KYC and trust‑building work that another platform already did.</p>
+        </article>
+        <article class="pain-card reveal">
+          <h3>Employer pain</h3>
+          <p>Hiring for gig or contract work means trusting a single app's rating — with no way to see a fuller, verified track record.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AUDIENCE SWITCHER ============ -->
+  <section class="audiences" id="audiences">
+    <div class="container">
+      <p class="eyebrow reveal">One Passport, Three Perspectives</p>
+      <h2 class="section-title reveal">Built for whoever needs to trust the record</h2>
+
+      <div class="switcher reveal">
+        <div class="switcher-tabs" role="tablist" aria-label="Choose an audience">
+          <button class="switcher-tab is-active" role="tab" aria-selected="true" aria-controls="panel-worker" id="tab-worker" data-audience="worker">Worker</button>
+          <button class="switcher-tab" role="tab" aria-selected="false" aria-controls="panel-platform" id="tab-platform" data-audience="platform">Platform</button>
+          <button class="switcher-tab" role="tab" aria-selected="false" aria-controls="panel-employer" id="tab-employer" data-audience="employer">Employer</button>
+        </div>
+
+        <div class="switcher-panels">
+          <div class="switcher-panel is-active" id="panel-worker" role="tabpanel" aria-labelledby="tab-worker" data-audience-panel="worker">
+            <h3>Carry your reputation with you, always</h3>
+            <ul>
+              <li>One verified passport works across every platform you work with</li>
+              <li>You choose what to share, and with whom, every single time</li>
+              <li>Ratings, training records, and history stay yours — even if you leave a platform</li>
+            </ul>
+          </div>
+
+          <div class="switcher-panel" id="panel-platform" role="tabpanel" aria-labelledby="tab-platform" data-audience-panel="platform" hidden>
+            <h3>Onboard trusted workers, faster</h3>
+            <ul>
+              <li>Skip redundant KYC — verify once through India Stack rails</li>
+              <li>Access consented reputation signals instead of starting from zero</li>
+              <li>Reduce fraud with tamper‑evident, timestamped verification records</li>
+            </ul>
+          </div>
+
+          <div class="switcher-panel" id="panel-employer" role="tabpanel" aria-labelledby="tab-employer" data-audience-panel="employer" hidden>
+            <h3>Verify a worker's history in seconds</h3>
+            <ul>
+              <li>Instant, consent‑based verification for gig and contract hires</li>
+              <li>See a cross‑platform track record, not a single app's rating</li>
+              <li>No surveillance — only what the worker has agreed to share</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <p class="eyebrow reveal">The Process</p>
+      <h2 class="section-title reveal">From verified identity to portable trust</h2>
+      <p class="section-lede reveal">
+        Four steps turn scattered, platform-locked history into one record the worker controls — built once, carried everywhere.
+      </p>
+
+      <ol class="timeline">
+        <li class="timeline-step reveal">
+          <span class="timeline-num">01</span>
+          <div class="timeline-body">
+            <h3>Verify identity</h3>
+            <p>The worker confirms their identity once through Aadhar, DigiLocker, and e‑Shram — India's existing DPI rails, not a new document to collect.</p>
+          </div>
+        </li>
+        <li class="timeline-step reveal">
+          <span class="timeline-num">02</span>
+          <div class="timeline-body">
+            <h3>Build the passport</h3>
+            <p>Ratings, completed jobs, and training records accumulate from every connected platform into one running history.</p>
+          </div>
+        </li>
+        <li class="timeline-step reveal">
+          <span class="timeline-num">03</span>
+          <div class="timeline-body">
+            <h3>Consent to share</h3>
+            <p>Before any platform or employer sees anything, the worker chooses exactly which categories to reveal — for that request only.</p>
+          </div>
+        </li>
+        <li class="timeline-step reveal">
+          <span class="timeline-num">04</span>
+          <div class="timeline-body">
+            <h3>Carry it anywhere</h3>
+            <p>The same verified passport travels to the next platform or employer — no re‑proving what's already been earned.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ WORKER PASSPORT DEMO ============ -->
+  <section class="passport-demo" id="passport-demo">
+    <div class="container">
+      <p class="eyebrow reveal">Try It</p>
+      <h2 class="section-title reveal">The worker passport, from the worker's seat</h2>
+      <p class="section-lede reveal">
+        This is what a worker sees before sharing anything. Toggle a category off and watch it disappear from what a platform would receive.
+      </p>
+
+      <div class="passport-shell reveal">
+        <div class="passport-card">
+          <div class="passport-card-header">
+            <div class="passport-avatar" aria-hidden="true">PS</div>
+            <div>
+              <h3 class="passport-name">Priya S.</h3>
+              <p class="passport-role">Delivery &amp; logistics · Member since 2022</p>
+            </div>
+            <span class="passport-verified-badge">Identity verified</span>
+          </div>
+
+          <div class="passport-stats">
+            <div class="passport-stat">
+              <span class="stat-value">4.8</span>
+              <span class="stat-label">Aggregate rating</span>
+            </div>
+            <div class="passport-stat">
+              <span class="stat-value">1,240</span>
+              <span class="stat-label">Jobs completed</span>
+            </div>
+            <div class="passport-stat">
+              <span class="stat-value">3</span>
+              <span class="stat-label">Platforms connected</span>
+            </div>
+          </div>
+
+          <div class="passport-credentials">
+            <h4>Verified credentials</h4>
+            <ul class="credential-list">
+              <li><span class="credential-check" aria-hidden="true">✓</span> Aadhaar‑linked identity</li>
+              <li><span class="credential-check" aria-hidden="true">✓</span> DigiLocker document verification</li>
+              <li><span class="credential-check" aria-hidden="true">✓</span> e‑Shram registration</li>
+              <li><span class="credential-check" aria-hidden="true">✓</span> Two‑wheeler safety training, 2024</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="consent-panel">
+          <h4>What to share with Platform B</h4>
+          <p class="consent-hint">Each category can be shared or withheld independently, every time.</p>
+
+          <div class="consent-toggle-list">
+            <label class="consent-toggle">
+              <span>Identity verification</span>
+              <input type="checkbox" checked data-category="identity">
+              <span class="toggle-track" aria-hidden="true"><span class="toggle-thumb"></span></span>
+            </label>
+            <label class="consent-toggle">
+              <span>Ratings &amp; reviews</span>
+              <input type="checkbox" checked data-category="ratings">
+              <span class="toggle-track" aria-hidden="true"><span class="toggle-thumb"></span></span>
+            </label>
+            <label class="consent-toggle">
+              <span>Full work history</span>
+              <input type="checkbox" data-category="history">
+              <span class="toggle-track" aria-hidden="true"><span class="toggle-thumb"></span></span>
+            </label>
+            <label class="consent-toggle">
+              <span>Training &amp; skill certificates</span>
+              <input type="checkbox" checked data-category="training">
+              <span class="toggle-track" aria-hidden="true"><span class="toggle-thumb"></span></span>
+            </label>
+          </div>
+
+          <div class="consent-preview">
+            <h4>Preview: what Platform B receives</h4>
+            <ul class="preview-list" id="preview-list">
+              <!-- populated by script.js -->
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
